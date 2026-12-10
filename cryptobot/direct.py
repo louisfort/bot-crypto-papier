@@ -141,7 +141,13 @@ def cycle(base: Path, debut_ms: int, cfg: dict | None = None, ecrire_excel: bool
     for nom, fab in REGLAGES.items():
         r = simulate(series, fab(), debut_ms, fin, feats=feats, veto=fabrique_veto(fiches))
         n = journaliser(rapports / f"journal_direct_{nom}.csv", r, now)
-        out[nom] = {**resume(r), "nouvelles_lignes_journal": n, "positions_ouvertes": list(r["open"])}
+        out[nom] = {**resume(r), "nouvelles_lignes_journal": n, "positions_ouvertes": list(r["open"]),
+                    "courbe": [[s["ts"], round(s["equity"], 2)] for s in r["snapshots"]],
+                    "derniers_trades": [{"crypto": t["symbol"], "sens": t["side"], "entree": t["entry_ts"],
+                                         "sortie": t["exit_ts"], "pnl": round(t["pnl"], 2), "ret": round(t["ret"], 4)}
+                                        for t in r["trades"][-15:]],
+                    "ouvertes": [{"crypto": sym, "sens": q.sens, "entree": q.t_entree, "mise": round(q.mise, 2)}
+                                 for sym, q in r["open"].items()]}
         if ecrire_excel and cfg is not None:
             from .excel import write_recap
             from .state import Store
@@ -218,6 +224,12 @@ def un_passage(base: Path, cfg: dict, jours: int = 60, debut_ms: int | None = No
     lignes += ["", "Détail : `recap_direct_*.xlsx` (Excel) et `journal_direct_*.csv` (chaque décision avec l'heure "
                "où le bot l'a vue ; ne compter que les lignes « direct »).",
                "Simulation sur prix publics Binance USDT ; les paris à la baisse supposent des contrats perpétuels."]
+    page = {"maj": int(time.time() * 1000), "debut": debut_ms, "fin": fin_ms,
+            "source": "https://github.com/louisfort/bot-crypto-papier",
+            "reglages": {nom: {k: x[k] for k in ("final", "trades", "gagnants_pct", "baisse_max_pct", "meilleur_trade_pct",
+                                                 "pire_trade_pct", "courbe", "derniers_trades", "ouvertes")}
+                         for nom, x in res.items()}}
+    (base / "reports" / "page.json").write_text(json.dumps(page, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (base / "reports" / "RESULTATS.md").write_text("\n".join(lignes) + "\n", encoding="utf-8")
     print("\n".join(lignes))
     return res
