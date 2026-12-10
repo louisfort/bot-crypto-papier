@@ -1,0 +1,5 @@
+# Un actif ou une paire par ligne. Le bot n'achète jamais ce qui figure ici.
+# Ajoute un actif dès qu'un délistage, une suspension ou un doute sérieux est annoncé.
+# Exemples :
+# XYZ
+# ABC/EUR

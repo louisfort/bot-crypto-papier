@@ -1,0 +1,8 @@
+# Testé avec Python 3.13 (Python 3.11+ requis)
+PyYAML>=6.0,<7
+requests>=2.31,<3
+openpyxl>=3.1,<4
+tzdata>=2024.1        # fuseau Europe/Paris sous Windows
+pytest>=8,<10
+# Données publiques réelles (download-data, paper/test-semaine --source public) :
+ccxt>=4.5,<5

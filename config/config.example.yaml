@@ -1,0 +1,105 @@
+# Configuration du laboratoire de trading — AUCUN SECRET ICI.
+# Les clés et jetons vont dans le fichier .env (jamais partagé, jamais commité).
+# Toutes les valeurs sont des SUGGESTIONS de départ, pas des garanties.
+
+mode: paper            # paper = argent fictif. "live" est verrouillé en phase 1.
+
+exchange:
+  id: bitstamp         # identifiant ccxt de la plateforme
+  quote: EUR
+  fees:                # palier le plus bas, à CONFIRMER dans ton compte
+    maker: 0.0030
+    taker: 0.0040
+  min_order_eur: 10.0  # valeur prudente ; le minimum réel est lu via l'API
+
+capital:
+  initial_eur: 100.0
+
+reglages:              # LES DEUX CURSEURS (1 à 5). Modifiables aussi via le panneau ou la commande reglages.
+  actifs: true         # true = les curseurs remplacent les valeurs marquées (*) ci-dessous
+  fichier: config/reglages.yaml
+  duree: 3             # 1 très court ... 5 moyen/long
+  risque: 3            # 1 prudent ... 5 agressif
+
+strategy:              # (*) valeurs remplacées par le curseur DURÉE quand reglages.actifs = true
+  timeframe: 4h
+  sma_fast: 20
+  sma_slow: 50
+  breakout_lookback: 20
+  atr_period: 14
+  min_atr_pct: 0.01
+  max_atr_pct: 0.08
+  regime_symbol: BTC/EUR
+  regime_sma: 180      # ≈ 30 jours
+  stop_atr_mult: 2.0
+  trail_atr_mult: 3.0
+  max_hold_bars: 60    # 10 jours
+  cooldown_bars: 6     # 1 jour
+  take_profit_r: null  # (*) objectif de gain, réglé par le curseur RISQUE
+
+universe:
+  max_assets: 15
+  min_avg_daily_volume_eur: 2000000
+  max_spread_pct: 0.005
+  min_history_bars: 250
+  max_gap_bars: 2
+  max_zero_volume_share: 0.05
+  max_abs_move_24h: 0.25
+  max_min_order_share: 0.15
+  blocklist_file: config/blocklist.txt
+
+risk:                  # (*) taille, nombre de positions et exposition : réglés par le curseur RISQUE
+  max_loss_per_trade_pct: 0.15   # STOP DE SÉCURITÉ : tout trade à −15 % est vendu, même en pause (max autorisé 0.30)
+  risk_per_trade_pct: 0.015      # 1,5 % du compte perdu si le stop est touché (hors trou de prix)
+  max_position_pct: 0.30         # 30 € max par position sur 100 €
+  max_total_exposure_pct: 0.80   # au moins 20 % toujours en liquidités
+  max_positions: 3
+  max_daily_loss_pct: 0.06       # achats suspendus jusqu'au lendemain UTC
+  max_spread_pct: 0.005
+  max_orders_per_hour: 4
+  max_orders_per_day: 12
+  warn_levels: [0.80, 0.65]      # avertissements à 80 € et 65 €
+  halt_level: 0.50               # arrêt + alerte urgente à 50 €
+  halt_mode: relative            # relative = 50 % des apports nets ; absolute = halt_absolute_eur
+  halt_absolute_eur: 50.0
+  on_halt: pause_all             # pause_all | pause_buys_keep_exits | liquidate
+  stale_candle_grace_min: 20
+  stale_price_max_sec: 180
+  uncertain_price_haircut: 0.10
+  max_uncertain_minutes: 30
+
+costs:
+  slippage_pct: 0.001
+  default_spread_pct: {BTC/EUR: 0.0008, ETH/EUR: 0.0010, default: 0.0030}
+  monthly_operating_eur: 0.0     # hébergement, API payantes... (0 si tout tourne sur ton PC)
+
+paper:
+  partial_fill_prob: 0.0
+  partial_fill_ratio: 0.5
+
+news:
+  enabled: true
+  events_file: config/events.csv
+  block_before_min: 120
+  block_after_min: 120
+  manual_pause_file: PAUSE_NEWS
+  llm: {enabled: false}
+
+wallets:
+  enabled: false                 # désactivé : pas de source fiable et abordable
+
+alerts:
+  console: true
+  file: logs/alerts.log
+  ntfy_url_env: CRYPTOBOT_NTFY_URL
+  telegram_token_env: CRYPTOBOT_TELEGRAM_TOKEN
+  telegram_chat_env: CRYPTOBOT_TELEGRAM_CHAT_ID
+  retry_minutes: 2
+
+storage:
+  db_path: state/cryptobot.sqlite
+
+loop:
+  poll_seconds: 60
+
+kill_switch_file: STOP

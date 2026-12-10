@@ -1,0 +1,36 @@
+name: Test en direct en papier (toutes les heures)
+
+on:
+  schedule:
+    - cron: "7 * * * *"      # chaque heure à hh:07 UTC
+  workflow_dispatch: {}      # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: test-direct
+  cancel-in-progress: false
+
+jobs:
+  passage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Modules
+        run: pip install -q PyYAML requests openpyxl tzdata
+      - name: Un passage du bot (aucun ordre réel)
+        run: |
+          test -f config/config.yaml || python -m cryptobot init
+          python -m cryptobot direct-passage --jours 60
+      - name: Enregistrer les résultats dans le dépôt
+        run: |
+          git config user.name "bot-papier"
+          git config user.email "bot-papier@users.noreply.github.com"
+          git add -f reports data/binance
+          git diff --cached --quiet || git commit -q -m "Passage du $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull -q --rebase && git push -q

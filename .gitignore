@@ -1,0 +1,12 @@
+.env
+/state/
+/logs/
+/reports/
+/data/
+STOP
+PAUSE_NEWS
+LIVE_ENABLED
+__pycache__/
+*.pyc
+.venv/
+config/config.yaml
