@@ -2,7 +2,7 @@ name: Test en direct en papier (toutes les heures)
 
 on:
   schedule:
-    - cron: "17 * * * *"     # chaque heure à hh:17 UTC (hh:17 heure de Paris + 1 h)
+    - cron: "23 * * * *"     # chaque heure à hh:17 UTC (hh:17 heure de Paris + 1 h)
   workflow_dispatch: {}      # bouton « Run workflow » pour lancer à la main
 
 permissions:
