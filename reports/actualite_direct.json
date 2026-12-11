@@ -350,5 +350,87 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1796974926446
+},
+{
+"source": "binance-49",
+"ts": 1796979608585,
+"titre": "Binance Will Support the Cash Dividend Distribution of Meta Platforms, Inc. (META), iShares MSCI South Korea ETF (EWY), iShares MSCI Brazil ETF (EWZ), iShares MSCI Brazil Small-Cap ETF (EWZS), iShares MSCI Taiwan ETF (EWT), iShares MSCI Japan ETF (EWJ), iShares Russell 2000 ETF (IWM), iShares Semiconductor ETF (SOXX), iShares Expanded Tech-Software Sector ETF (IGV), iShares Future AI & Tech ETF (ARTY), Salesforce, Inc. (CRM), and SPDR S&P 500 ETF Trust (SPY) via bStocks",
+"type": null,
+"cryptos": [],
+"vu_le": 1797008461950
+},
+{
+"source": "binance-48",
+"ts": 1796982305299,
+"titre": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+"type": "ajout_services",
+"cryptos": [
+"PREDICT"
+],
+"vu_le": 1797008461951
+},
+{
+"source": "cointelegraph.com",
+"ts": 1796996301000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1797008461951
+},
+{
+"source": "cointelegraph.com",
+"ts": 1796994900000,
+"titre": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+"type": null,
+"cryptos": [],
+"vu_le": 1797008461951
+},
+{
+"source": "cointelegraph.com",
+"ts": 1796992891000,
+"titre": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+"type": null,
+"cryptos": [],
+"vu_le": 1797008461951
+},
+{
+"source": "cointelegraph.com",
+"ts": 1796989928000,
+"titre": "Ledger says Bitcoin Taproot flaw was patched in November",
+"type": null,
+"cryptos": [],
+"vu_le": 1797008461951
+},
+{
+"source": "cointelegraph.com",
+"ts": 1796987280000,
+"titre": "THORChain proposal offers nodes a way to turn away illicit funds",
+"type": null,
+"cryptos": [],
+"vu_le": 1797008461951
+},
+{
+"source": "cointelegraph.com",
+"ts": 1796983355000,
+"titre": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+"type": null,
+"cryptos": [],
+"vu_le": 1797008461951
+},
+{
+"source": "cointelegraph.com",
+"ts": 1796980493000,
+"titre": "Washington state judge rules Coinbase staking is not a security",
+"type": null,
+"cryptos": [],
+"vu_le": 1797008461951
+},
+{
+"source": "cointelegraph.com",
+"ts": 1796975916000,
+"titre": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+"type": null,
+"cryptos": [],
+"vu_le": 1797008461951
 }
 ]
