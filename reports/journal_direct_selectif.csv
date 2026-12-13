@@ -1,0 +1,3 @@
+﻿evenement;crypto;sens;heure_marche;prix;detail;vu_le;statut
+entrée;ETC;hausse;2026-12-13 08:00 UTC;5.08;mise 30.01 €;2026-12-13 13:35 UTC;rattrapage (pas pris en direct)
+sortie;ETC;hausse;2026-12-13 09:30 UTC;4.87268;stop, résultat -1.24 € (-4.1%);2026-12-13 13:35 UTC;rattrapage (pas pris en direct)
