@@ -560,5 +560,45 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797205242700
+},
+{
+"source": "binance-49",
+"ts": 1797217206042,
+"titre": "Binance Will Support the Capital Gains Distribution of iShares MSCI South Korea ETF (EWY), iShares MSCI Taiwan ETF (EWT), iShares Future AI & Tech ETF (ARTY) via bStocks",
+"type": null,
+"cryptos": [],
+"vu_le": 1797224978536
+},
+{
+"source": "binance-49",
+"ts": 1797220810430,
+"titre": "Binance Pay Brings QR Payments to Indonesia with a Limited-Time 10% Discount for Tourists!",
+"type": null,
+"cryptos": [],
+"vu_le": 1797224978536
+},
+{
+"source": "binance-49",
+"ts": 1797224404894,
+"titre": "Binance Will Support the Capital Gains Distribution of Direxion Daily MU Bull 2X Shares (MUU) via bStocks",
+"type": null,
+"cryptos": [],
+"vu_le": 1797224978536
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797215113000,
+"titre": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+"type": null,
+"cryptos": [],
+"vu_le": 1797224978537
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797206563000,
+"titre": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+"type": null,
+"cryptos": [],
+"vu_le": 1797224978537
 }
 ]
