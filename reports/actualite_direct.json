@@ -608,5 +608,85 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797232482503
+},
+{
+"source": "binance-49",
+"ts": 1797253384165,
+"titre": "Notice of Updates on the Special Dividend Funding Amount of EWYUSDT, EWTUSDT and ARTYUSDT Perpetual Contracts",
+"type": null,
+"cryptos": [],
+"vu_le": 1797279282061
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797272299000,
+"titre": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
+"type": null,
+"cryptos": [],
+"vu_le": 1797279282061
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797269262000,
+"titre": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+"type": null,
+"cryptos": [],
+"vu_le": 1797279282061
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797254574000,
+"titre": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
+"type": null,
+"cryptos": [],
+"vu_le": 1797279282061
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797253203000,
+"titre": "UK launches inquiry into stablecoins, digital pound and tokenization",
+"type": null,
+"cryptos": [],
+"vu_le": 1797279282061
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797248994000,
+"titre": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+"type": null,
+"cryptos": [],
+"vu_le": 1797279282061
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797245407000,
+"titre": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
+"type": null,
+"cryptos": [],
+"vu_le": 1797279282061
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797243949000,
+"titre": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
+"type": null,
+"cryptos": [],
+"vu_le": 1797279282061
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797236039000,
+"titre": "Worst December in 13 years? Three things to know in Bitcoin this week",
+"type": null,
+"cryptos": [],
+"vu_le": 1797279282061
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797233762000,
+"titre": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+"type": null,
+"cryptos": [],
+"vu_le": 1797279282061
 }
 ]
