@@ -688,5 +688,37 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797279282061
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797287365000,
+"titre": "Massachusetts top court upholds ban on Kalshi sports contracts",
+"type": null,
+"cryptos": [],
+"vu_le": 1797288800685
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797285101000,
+"titre": "US regulator kicks off stablecoin licensing under new federal rules",
+"type": null,
+"cryptos": [],
+"vu_le": 1797288800685
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797283626000,
+"titre": "US disrupts Akira ransomware network following $3M USDT seizure",
+"type": null,
+"cryptos": [],
+"vu_le": 1797288800685
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797278937000,
+"titre": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+"type": null,
+"cryptos": [],
+"vu_le": 1797288800685
 }
 ]
