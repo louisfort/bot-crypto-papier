@@ -720,5 +720,157 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797288800685
+},
+{
+"source": "binance-49",
+"ts": 1797292842383,
+"titre": "Updated Special Dividend Funding Amount of EWYUSDT, EWTUSDT and ARTYUSDT Perpetual Contracts Notice",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588261
+},
+{
+"source": "binance-49",
+"ts": 1797307208446,
+"titre": "Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-16)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588261
+},
+{
+"source": "binance-49",
+"ts": 1797314420128,
+"titre": "Binance Portfolio Margin Account Conditional Order Service Maintenance (2026-12-16)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588261
+},
+{
+"source": "binance-48",
+"ts": 1797322530894,
+"titre": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588261
+},
+{
+"source": "binance-161",
+"ts": 1797327002742,
+"titre": "Binance Margin And Loans Will Delist ADX, DCR, MBL and SC on 2026-12-18",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588261
+},
+{
+"source": "binance-161",
+"ts": 1797333291164,
+"titre": "Binance Futures Will Delist Multiple USDⓈ-M Perpetual Contracts",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
+},
+{
+"source": "binance-161",
+"ts": 1797335114987,
+"titre": "Binance Margin Will Delist PNUT on 2026-12-16",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797342383000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797341400000,
+"titre": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797340667000,
+"titre": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797338998000,
+"titre": "Ledger traces private key vulnerability to operating system bug",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797334746000,
+"titre": "Euroclear, French central bank launch tokenized debt in $322B market",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797334200000,
+"titre": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797332275000,
+"titre": "EU regulator urges crypto users to avoid unauthorized providers",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797328107000,
+"titre": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797320953000,
+"titre": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797313091000,
+"titre": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797298987000,
+"titre": "US states sue to block CFTC’s new prediction market rule",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797291542000,
+"titre": "Trezor says more data leaked from Skladon, affecting 114K customers",
+"type": null,
+"cryptos": [],
+"vu_le": 1797353588262
 }
 ]
