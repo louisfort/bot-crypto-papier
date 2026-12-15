@@ -872,5 +872,47 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797353588262
+},
+{
+"source": "binance-161",
+"ts": 1797354782561,
+"titre": "Binance Will Delist PNUT on 2026-12-16",
+"type": "retrait",
+"cryptos": [
+"PNUT"
+],
+"vu_le": 1797365666646
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797361843000,
+"titre": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+"type": null,
+"cryptos": [],
+"vu_le": 1797365666646
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797358779000,
+"titre": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+"type": null,
+"cryptos": [],
+"vu_le": 1797365666646
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797357812000,
+"titre": "US producer prices fall less than expected as Bitcoin slides to $44K",
+"type": null,
+"cryptos": [],
+"vu_le": 1797365666646
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797356306000,
+"titre": "Google Cloud shuts down blockchain node services amid institutional push",
+"type": null,
+"cryptos": [],
+"vu_le": 1797365666646
 }
 ]
