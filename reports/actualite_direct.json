@@ -914,5 +914,101 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797365666646
+},
+{
+"source": "binance-48",
+"ts": 1797382802661,
+"titre": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+"type": null,
+"cryptos": [],
+"vu_le": 1797405285495
+},
+{
+"source": "binance-48",
+"ts": 1797384610173,
+"titre": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+"type": null,
+"cryptos": [],
+"vu_le": 1797405285495
+},
+{
+"source": "binance-49",
+"ts": 1797393604155,
+"titre": "Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-16)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797405285495
+},
+{
+"source": "binance-161",
+"ts": 1797397218635,
+"titre": "Notice of Removal of Spot Trading Pairs - 2026-12-18",
+"type": null,
+"cryptos": [],
+"vu_le": 1797405285495
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797400499000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1797405285495
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797395520000,
+"titre": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+"type": null,
+"cryptos": [],
+"vu_le": 1797405285495
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797391785000,
+"titre": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+"type": null,
+"cryptos": [],
+"vu_le": 1797405285495
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797386133000,
+"titre": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+"type": null,
+"cryptos": [],
+"vu_le": 1797405285495
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797372140000,
+"titre": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+"type": null,
+"cryptos": [],
+"vu_le": 1797405285495
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797371260000,
+"titre": "WisdomTree secures SEC relief for tokenized ETF shares",
+"type": null,
+"cryptos": [],
+"vu_le": 1797405285495
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797369026000,
+"titre": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+"type": null,
+"cryptos": [],
+"vu_le": 1797405285495
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797367488000,
+"titre": "Bank of England lays out final terms for sterling stablecoins",
+"type": null,
+"cryptos": [],
+"vu_le": 1797405285495
 }
 ]
