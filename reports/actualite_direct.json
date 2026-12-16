@@ -1010,5 +1010,93 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797405285495
+},
+{
+"source": "binance-48",
+"ts": 1797410708862,
+"titre": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797447571775
+},
+{
+"source": "binance-49",
+"ts": 1797418806225,
+"titre": "Binance Alpha Trading Competition: Trade XnY (XNY) and Share $200K Worth of Rewards (2026-12-16)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797447571775
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797445045000,
+"titre": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+"type": null,
+"cryptos": [],
+"vu_le": 1797447571775
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797438255000,
+"titre": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+"type": null,
+"cryptos": [],
+"vu_le": 1797447571775
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797428649000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1797447571775
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797426900000,
+"titre": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+"type": null,
+"cryptos": [],
+"vu_le": 1797447571775
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797426334000,
+"titre": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+"type": null,
+"cryptos": [],
+"vu_le": 1797447571775
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797416767000,
+"titre": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+"type": null,
+"cryptos": [],
+"vu_le": 1797447571775
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797415534000,
+"titre": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+"type": null,
+"cryptos": [],
+"vu_le": 1797447571775
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797410589000,
+"titre": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+"type": null,
+"cryptos": [],
+"vu_le": 1797447571775
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797408449000,
+"titre": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+"type": null,
+"cryptos": [],
+"vu_le": 1797447571775
 }
 ]
