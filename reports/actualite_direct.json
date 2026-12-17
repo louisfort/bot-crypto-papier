@@ -1170,5 +1170,93 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797492203812
+},
+{
+"source": "binance-49",
+"ts": 1797505204927,
+"titre": "Binance Alpha Trading Competition: Trade Zest Protocol (ZEST) and Share $200K Worth of Rewards (2026-12-17)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797517807940
+},
+{
+"source": "binance-49",
+"ts": 1797508803499,
+"titre": "Binance Convert and Buy/Sell Now Support Fiat to Fiat Transaction",
+"type": null,
+"cryptos": [],
+"vu_le": 1797517807940
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797516000000,
+"titre": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+"type": null,
+"cryptos": [],
+"vu_le": 1797517807940
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797513638000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1797517807940
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797513197000,
+"titre": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+"type": null,
+"cryptos": [],
+"vu_le": 1797517807940
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797512400000,
+"titre": "Tokenized stocks find an unlikely growth engine in memecoins",
+"type": null,
+"cryptos": [],
+"vu_le": 1797517807940
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797510646000,
+"titre": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+"type": null,
+"cryptos": [],
+"vu_le": 1797517807940
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797507551000,
+"titre": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+"type": null,
+"cryptos": [],
+"vu_le": 1797517807941
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797504714000,
+"titre": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+"type": null,
+"cryptos": [],
+"vu_le": 1797517807941
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797499562000,
+"titre": "Zcash activates quantum-resistant payments in latest network upgrade",
+"type": null,
+"cryptos": [],
+"vu_le": 1797517807941
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797495455000,
+"titre": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+"type": null,
+"cryptos": [],
+"vu_le": 1797517807941
 }
 ]
