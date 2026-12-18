@@ -1418,5 +1418,45 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797598695014
+},
+{
+"source": "binance-49",
+"ts": 1797609431449,
+"titre": "Important: Transactions with Certain Crypto-Asset Service Providers/Platforms (2026-12-18)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797617524355
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797615644000,
+"titre": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+"type": null,
+"cryptos": [],
+"vu_le": 1797617524355
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797605036000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1797617524355
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797604531000,
+"titre": "Bitget secures Dubai license for spot and margin crypto trading",
+"type": null,
+"cryptos": [],
+"vu_le": 1797617524355
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797601907000,
+"titre": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+"type": null,
+"cryptos": [],
+"vu_le": 1797617524355
 }
 ]
