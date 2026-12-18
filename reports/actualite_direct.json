@@ -1346,5 +1346,77 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797572107976
+},
+{
+"source": "binance-49",
+"ts": 1797580803097,
+"titre": "Binance Will Support the Cash Dividend Distribution of Invesco QQQ Trust (QQQ), VanEck Semiconductor ETF (SMH), Broadcom Inc. (AVGO), Vistra Corp. (VST), Seagate Technology Holdings plc (STX), ProShares UltraPro Short QQQ (SQQQ), and ProShares UltraPro QQQ (TQQQ) via bStocks",
+"type": null,
+"cryptos": [],
+"vu_le": 1797598695014
+},
+{
+"source": "binance-161",
+"ts": 1797586202232,
+"titre": "Binance Alpha Will Remove PUNDIAI, XCX, OBT, NS, 1, DMC, FLY, 老子, GAIN, LYN, MAT, BABYSHARK, POP, PIGGY, NODE (2026-12-18)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797598695014
+},
+{
+"source": "binance-48",
+"ts": 1797587095033,
+"titre": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797598695014
+},
+{
+"source": "binance-49",
+"ts": 1797593405059,
+"titre": "Binance Wallet to Discontinue Support for Cyber",
+"type": null,
+"cryptos": [],
+"vu_le": 1797598695014
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797595207000,
+"titre": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+"type": null,
+"cryptos": [],
+"vu_le": 1797598695014
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797591797000,
+"titre": "OKX credits regulated derivatives for its European volume surge",
+"type": null,
+"cryptos": [],
+"vu_le": 1797598695014
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797587659000,
+"titre": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+"type": null,
+"cryptos": [],
+"vu_le": 1797598695014
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797578655000,
+"titre": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+"type": null,
+"cryptos": [],
+"vu_le": 1797598695014
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797573600000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1797598695014
 }
 ]
