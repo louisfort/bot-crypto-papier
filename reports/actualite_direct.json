@@ -1506,5 +1506,37 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797643498068
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797768900000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1797773440234
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797767580000,
+"titre": "Microsoft accelerates post-quantum encryption development: Reuters",
+"type": null,
+"cryptos": [],
+"vu_le": 1797773440234
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797757500000,
+"titre": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+"type": null,
+"cryptos": [],
+"vu_le": 1797773440234
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797752580000,
+"titre": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+"type": null,
+"cryptos": [],
+"vu_le": 1797773440234
 }
 ]
