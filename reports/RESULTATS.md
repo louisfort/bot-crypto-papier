@@ -1,11 +1,11 @@
-# Test en direct en papier — mis à jour le 21/12/2026 08:14 (heure de Paris)
+# Test en direct en papier — mis à jour le 21/12/2026 10:06 (heure de Paris)
 
 Départ : 10/12/2026 17:00 · fin : 08/02/2027 17:00 · 100 € fictifs par réglage · **aucun ordre réel**
 
 | Réglage | Compte | Trades fermés | Gagnants | Plus forte baisse | Positions ouvertes |
 |---|---|---|---|---|---|
 | selectif | 96.20 € | 4 | 25.0 % | -4.3 % | aucune |
-| gros_gains | 95.09 € | 3 | 0.0 % | -4.9 % | PEPE |
+| gros_gains | 94.80 € | 3 | 0.0 % | -5.2 % | PEPE |
 
 Détail : `recap_direct_*.xlsx` (Excel) et `journal_direct_*.csv` (chaque décision avec l'heure où le bot l'a vue ; ne compter que les lignes « direct »).
 Simulation sur prix publics Binance USDT ; les paris à la baisse supposent des contrats perpétuels.
