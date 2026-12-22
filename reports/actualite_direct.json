@@ -1786,5 +1786,37 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797923666637
+},
+{
+"source": "binance-161",
+"ts": 1797925203229,
+"titre": "Binance Margin Will Delist INIT on 2026-12-22",
+"type": null,
+"cryptos": [],
+"vu_le": 1797930432827
+},
+{
+"source": "binance-49",
+"ts": 1797926429614,
+"titre": "Binance Futures Will Apply Last Price Protected Mechanism on USDⓈ-Margined INITUSDT Perpetual Contract (2026-12-22)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797930432827
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797926140000,
+"titre": "Ondo founder’s mother plans to hire new CEO after court victory",
+"type": null,
+"cryptos": [],
+"vu_le": 1797930432827
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797848550000,
+"titre": "Late Ondo founder’s mother wins key ruling in battle for control",
+"type": null,
+"cryptos": [],
+"vu_le": 1797930432827
 }
 ]
