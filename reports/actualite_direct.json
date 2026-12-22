@@ -1818,5 +1818,101 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797930432827
+},
+{
+"source": "binance-48",
+"ts": 1797939003636,
+"titre": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
+"type": null,
+"cryptos": [],
+"vu_le": 1797958590098
+},
+{
+"source": "binance-48",
+"ts": 1797942606706,
+"titre": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
+"type": null,
+"cryptos": [],
+"vu_le": 1797958590098
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797948298000,
+"titre": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+"type": null,
+"cryptos": [],
+"vu_le": 1797958590098
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797946629000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1797958590098
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797946339000,
+"titre": "Stacks moves up post-quantum upgrade target to Q1 2027",
+"type": null,
+"cryptos": [],
+"vu_le": 1797958590098
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797944400000,
+"titre": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+"type": null,
+"cryptos": [],
+"vu_le": 1797958590098
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797942110000,
+"titre": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+"type": null,
+"cryptos": [],
+"vu_le": 1797958590098
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797940917000,
+"titre": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+"type": null,
+"cryptos": [],
+"vu_le": 1797958590098
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797939644000,
+"titre": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+"type": null,
+"cryptos": [],
+"vu_le": 1797958590098
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797936792000,
+"titre": "Eclipse announces wind-down 2 years after mainnet launch",
+"type": null,
+"cryptos": [],
+"vu_le": 1797958590098
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797934455000,
+"titre": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+"type": null,
+"cryptos": [],
+"vu_le": 1797958590098
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797931676000,
+"titre": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+"type": null,
+"cryptos": [],
+"vu_le": 1797958590098
 }
 ]
