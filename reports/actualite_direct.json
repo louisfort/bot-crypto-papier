@@ -1746,5 +1746,45 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1797903322460
+},
+{
+"source": "binance-49",
+"ts": 1797910202701,
+"titre": "Binance Futures Will List USDⓈ-M & COIN-M Quarterly 0625 Delivery Contracts (2026-12-25)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797923666637
+},
+{
+"source": "binance-49",
+"ts": 1797919202747,
+"titre": "Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-23)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797923666637
+},
+{
+"source": "binance-49",
+"ts": 1797922802104,
+"titre": "Update on the Margin Tiers of USDⓈ-M Perpetual Contracts (2026-12-26)",
+"type": null,
+"cryptos": [],
+"vu_le": 1797923666637
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797919200000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1797923666637
+},
+{
+"source": "cointelegraph.com",
+"ts": 1797910581000,
+"titre": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+"type": null,
+"cryptos": [],
+"vu_le": 1797923666637
 }
 ]
