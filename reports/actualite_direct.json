@@ -2226,5 +2226,53 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1798112408323
+},
+{
+"source": "binance-49",
+"ts": 1798116308862,
+"titre": "Important Updates on Dividend Adjustment Process of SAMSUNGUSDT TradFi Perpetual Contract (2026-12-29)",
+"type": null,
+"cryptos": [],
+"vu_le": 1798138520995
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798135200000,
+"titre": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+"type": null,
+"cryptos": [],
+"vu_le": 1798138520995
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798133514000,
+"titre": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+"type": null,
+"cryptos": [],
+"vu_le": 1798138520995
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798129560000,
+"titre": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+"type": null,
+"cryptos": [],
+"vu_le": 1798138520995
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798118701000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1798138520995
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798115056000,
+"titre": "Russia’s largest bank Sberbank rolls out crypto trading",
+"type": null,
+"cryptos": [],
+"vu_le": 1798138520995
 }
 ]
