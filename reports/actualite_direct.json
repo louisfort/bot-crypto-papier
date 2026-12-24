@@ -2122,5 +2122,45 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1798067540641
+},
+{
+"source": "binance-49",
+"ts": 1798077602348,
+"titre": "Binance Now Supports 105 bStocks Tokenized Securities as VIP Loan Collateral Assets (2026-12-24)",
+"type": null,
+"cryptos": [],
+"vu_le": 1798082808861
+},
+{
+"source": "binance-49",
+"ts": 1798081206583,
+"titre": "Binance Will Support the Cash Dividend Distribution of MU, MVLL, INTW, SKDD, SKUU, NVDL, MUU, SOXX, KORU, SOXL, TMF, and DRAM via bStocks",
+"type": null,
+"cryptos": [],
+"vu_le": 1798082808861
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798080787000,
+"titre": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+"type": null,
+"cryptos": [],
+"vu_le": 1798082808862
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798075706000,
+"titre": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+"type": null,
+"cryptos": [],
+"vu_le": 1798082808862
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798071648000,
+"titre": "5 unsettling ways AI could change privacy forever",
+"type": null,
+"cryptos": [],
+"vu_le": 1798082808862
 }
 ]
