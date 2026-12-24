@@ -2194,5 +2194,37 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1798096473834
+},
+{
+"source": "binance-49",
+"ts": 1798081206583,
+"titre": "Binance Will Support the Cash Dividend Distribution of MU, MVLL, INTW, SKDD, SKUU, NVDL, MUU, SOXS, KORU, SOXL, TMF, and DRAM via bStocks",
+"type": null,
+"cryptos": [],
+"vu_le": 1798112408323
+},
+{
+"source": "binance-49",
+"ts": 1798099205425,
+"titre": "Binance Exchange Extends Zero Maker Fee Promotion for bStocks Trading Pairs - 2026-12-24",
+"type": null,
+"cryptos": [],
+"vu_le": 1798112408323
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798109782000,
+"titre": "US Treasury finalizes rules for state oversight of stablecoins",
+"type": null,
+"cryptos": [],
+"vu_le": 1798112408323
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798103288000,
+"titre": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+"type": null,
+"cryptos": [],
+"vu_le": 1798112408323
 }
 ]
