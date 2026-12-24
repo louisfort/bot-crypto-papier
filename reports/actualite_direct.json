@@ -2162,5 +2162,37 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1798082808862
+},
+{
+"source": "binance-49",
+"ts": 1798084808297,
+"titre": "Binance Will Extend the Monitoring Tag to Include BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR & WAXP on 2026-12-24",
+"type": null,
+"cryptos": [],
+"vu_le": 1798096473834
+},
+{
+"source": "binance-49",
+"ts": 1798095607477,
+"titre": "Binance Futures Updates Trading Fee Discount for TradFi Perps (2026-12-30)",
+"type": null,
+"cryptos": [],
+"vu_le": 1798096473834
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798092000000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1798096473834
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798086425000,
+"titre": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+"type": null,
+"cryptos": [],
+"vu_le": 1798096473834
 }
 ]
