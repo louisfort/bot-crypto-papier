@@ -1,4 +1,4 @@
-# Test en direct en papier — mis à jour le 25/12/2026 15:05 (heure de Paris)
+# Test en direct en papier — mis à jour le 25/12/2026 20:56 (heure de Paris)
 
 Départ : 10/12/2026 17:00 · fin : 08/02/2027 17:00 · 100 € fictifs par réglage · **aucun ordre réel**
 
