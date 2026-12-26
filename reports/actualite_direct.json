@@ -2346,5 +2346,21 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1798243947525
+},
+{
+"source": "binance-49",
+"ts": 1798289447662,
+"titre": "Notice of Updates on the Dividend Adjustment Process of Multiple TradFi Perpetual Contracts",
+"type": null,
+"cryptos": [],
+"vu_le": 1798291439841
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798286400000,
+"titre": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+"type": null,
+"cryptos": [],
+"vu_le": 1798291439841
 }
 ]
