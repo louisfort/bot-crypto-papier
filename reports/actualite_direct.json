@@ -2426,5 +2426,45 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1798442087889
+},
+{
+"source": "binance-49",
+"ts": 1798455604298,
+"titre": "Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-12-31)",
+"type": null,
+"cryptos": [],
+"vu_le": 1798458515520
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798457987000,
+"titre": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+"type": null,
+"cryptos": [],
+"vu_le": 1798458515520
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798454195000,
+"titre": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+"type": null,
+"cryptos": [],
+"vu_le": 1798458515520
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798452134000,
+"titre": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+"type": null,
+"cryptos": [],
+"vu_le": 1798458515520
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798446825000,
+"titre": "China warns of crypto mining malware targeting AI developers",
+"type": null,
+"cryptos": [],
+"vu_le": 1798458515520
 }
 ]
