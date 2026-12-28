@@ -2546,5 +2546,29 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1798488878619
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798495147000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1798497543263
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798492485000,
+"titre": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+"type": null,
+"cryptos": [],
+"vu_le": 1798497543263
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798491372000,
+"titre": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+"type": null,
+"cryptos": [],
+"vu_le": 1798497543263
 }
 ]
