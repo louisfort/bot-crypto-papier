@@ -2578,5 +2578,21 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1798519350861
+},
+{
+"source": "binance-49",
+"ts": 1798524010908,
+"titre": "Update on the Leverage & Margin Tiers of USDⓈ-M Perpetual Contracts (2026-12-31)",
+"type": null,
+"cryptos": [],
+"vu_le": 1798528465575
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798520250000,
+"titre": "Coinbase hacker began prepping 19 months before attack: BitOK",
+"type": null,
+"cryptos": [],
+"vu_le": 1798528465575
 }
 ]
