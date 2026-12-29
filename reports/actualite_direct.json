@@ -2658,5 +2658,53 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1798551628342
+},
+{
+"source": "binance-49",
+"ts": 1798552803889,
+"titre": "Binance Will Support Potential Excise Distribution for EWY, EWZ, EWZS, EWT, EWJ, IWM, SOXX, IGV, ARTY, SQQQ, TQQQ, UVXY, SPY via bStocks",
+"type": null,
+"cryptos": [],
+"vu_le": 1798575286339
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798571230000,
+"titre": "Argentina rules out crypto payments for citizenship amid economic recession",
+"type": null,
+"cryptos": [],
+"vu_le": 1798575286339
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798566109000,
+"titre": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+"type": null,
+"cryptos": [],
+"vu_le": 1798575286339
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798563151000,
+"titre": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+"type": null,
+"cryptos": [],
+"vu_le": 1798575286339
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798556400000,
+"titre": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+"type": null,
+"cryptos": [],
+"vu_le": 1798575286339
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798552005000,
+"titre": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+"type": null,
+"cryptos": [],
+"vu_le": 1798575286339
 }
 ]
