@@ -2762,5 +2762,29 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1798595726603
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798610400000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1798614880955
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798603096000,
+"titre": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+"type": null,
+"cryptos": [],
+"vu_le": 1798614880955
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798595658000,
+"titre": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+"type": null,
+"cryptos": [],
+"vu_le": 1798614880955
 }
 ]
