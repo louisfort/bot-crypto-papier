@@ -2786,5 +2786,37 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1798614880955
+},
+{
+"source": "binance-49",
+"ts": 1798552803889,
+"titre": "Binance Will Support Potential Excise Distribution for EWY, EWZ, EWZS, EWT, EWJ, IWM, SOXX, IGV, ARTY, SMH, SQQQ, TQQQ, UVXY, SPY via bStocks",
+"type": null,
+"cryptos": [],
+"vu_le": 1798622998235
+},
+{
+"source": "binance-49",
+"ts": 1798621202765,
+"titre": "Binance Updates Interest Rebate Program for Institutional Loans",
+"type": null,
+"cryptos": [],
+"vu_le": 1798622998235
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798618175000,
+"titre": "What EU crypto users need to know about the Jan. 1 tax deadline",
+"type": null,
+"cryptos": [],
+"vu_le": 1798622998235
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798616657000,
+"titre": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+"type": null,
+"cryptos": [],
+"vu_le": 1798622998235
 }
 ]
