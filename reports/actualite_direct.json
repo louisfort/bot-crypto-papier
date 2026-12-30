@@ -2818,5 +2818,93 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1798622998235
+},
+{
+"source": "binance-49",
+"ts": 1798624813661,
+"titre": "Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-30)",
+"type": null,
+"cryptos": [],
+"vu_le": 1798652687819
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798647692000,
+"titre": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+"type": null,
+"cryptos": [],
+"vu_le": 1798652687819
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798646341000,
+"titre": "Bitcoin price tests $49K as markets brace for Fed minutes",
+"type": null,
+"cryptos": [],
+"vu_le": 1798652687819
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798638537000,
+"titre": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+"type": null,
+"cryptos": [],
+"vu_le": 1798652687819
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798636830000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1798652687819
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798636072000,
+"titre": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+"type": null,
+"cryptos": [],
+"vu_le": 1798652687819
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798635780000,
+"titre": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+"type": null,
+"cryptos": [],
+"vu_le": 1798652687819
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798631063000,
+"titre": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+"type": null,
+"cryptos": [],
+"vu_le": 1798652687819
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798628400000,
+"titre": "Three ways crypto could deepen its ties with Wall Street in 2027",
+"type": null,
+"cryptos": [],
+"vu_le": 1798652687819
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798626356000,
+"titre": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+"type": null,
+"cryptos": [],
+"vu_le": 1798652687819
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798624866000,
+"titre": "Bittensor stops producing blocks amid suspected crypto exploit",
+"type": null,
+"cryptos": [],
+"vu_le": 1798652687820
 }
 ]
