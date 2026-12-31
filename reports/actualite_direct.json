@@ -2970,5 +2970,45 @@
 "type": null,
 "cryptos": [],
 "vu_le": 1798674268396
+},
+{
+"source": "binance-49",
+"ts": 1798682410041,
+"titre": "Binance Will Support JPM, MRVL and ORCL Cash Dividend Distribution via bStocks",
+"type": null,
+"cryptos": [],
+"vu_le": 1798699446591
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798696800000,
+"titre": "Here’s what happened in crypto today",
+"type": null,
+"cryptos": [],
+"vu_le": 1798699446591
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798693747000,
+"titre": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+"type": null,
+"cryptos": [],
+"vu_le": 1798699446591
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798683245000,
+"titre": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+"type": null,
+"cryptos": [],
+"vu_le": 1798699446591
+},
+{
+"source": "cointelegraph.com",
+"ts": 1798673218000,
+"titre": "NSA names cryptographic algorithms at risk from AI advances",
+"type": null,
+"cryptos": [],
+"vu_le": 1798699446591
 }
 ]
